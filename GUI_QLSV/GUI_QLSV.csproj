@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FDC62546-6BE4-40E7-A8E3-B409AA5F0E67}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>GUI_QLSV</RootNamespace>
+    <AssemblyName>GUI_QLSV</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\FrmBCTKe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmBCTKe.Designer.cs">
+      <DependentUpon>FrmBCTKe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmDangKyHocPhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmDangKyHocPhan.Designer.cs">
+      <DependentUpon>FrmDangKyHocPhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmQLDaoTao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmQLDaoTao.Designer.cs">
+      <DependentUpon>FrmQLDaoTao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmMainAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmMainAdmin.Designer.cs">
+      <DependentUpon>FrmMainAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmQLDiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmQLDiem.Designer.cs">
+      <DependentUpon>FrmQLDiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmQLLichThi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmQLLichThi.Designer.cs">
+      <DependentUpon>FrmQLLichThi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmQLSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmQLSV.Designer.cs">
+      <DependentUpon>FrmQLSV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmQuanLyHocPhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmQuanLyHocPhan.Designer.cs">
+      <DependentUpon>FrmQuanLyHocPhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmQuanLyMonHoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmQuanLyMonHoc.Designer.cs">
+      <DependentUpon>FrmQuanLyMonHoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmQuanLyTKB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmQuanLyTKB.Designer.cs">
+      <DependentUpon>FrmQuanLyTKB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmTongQuan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmTongQuan.Designer.cs">
+      <DependentUpon>FrmTongQuan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDangNhap.Designer.cs">
+      <DependentUpon>FrmDangNhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiangVien\FmTKBGV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiangVien\FmTKBGV.Designer.cs">
+      <DependentUpon>FmTKBGV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiangVien\FrmMainGV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiangVien\FrmMainGV.Designer.cs">
+      <DependentUpon>FrmMainGV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiangVien\FrmNhapDiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiangVien\FrmNhapDiem.Designer.cs">
+      <DependentUpon>FrmNhapDiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SinhVien\FrmDiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinhVien\FrmDiem.Designer.cs">
+      <DependentUpon>FrmDiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SinhVien\FrmDKHP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinhVien\FrmDKHP.Designer.cs">
+      <DependentUpon>FrmDKHP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SinhVien\FrmLichThi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinhVien\FrmLichThi.Designer.cs">
+      <DependentUpon>FrmLichThi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SinhVien\FrmMainSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinhVien\FrmMainSV.Designer.cs">
+      <DependentUpon>FrmMainSV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SinhVien\FrmTKBHky.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinhVien\FrmTKBHky.Designer.cs">
+      <DependentUpon>FrmTKBHky.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SinhVien\FrmTKBTuan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinhVien\FrmTKBTuan.Designer.cs">
+      <DependentUpon>FrmTKBTuan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SinhVien\FrmTTSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinhVien\FrmTTSV.Designer.cs">
+      <DependentUpon>FrmTTSV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Admin\FrmBCTKe.resx">
+      <DependentUpon>FrmBCTKe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmDangKyHocPhan.resx">
+      <DependentUpon>FrmDangKyHocPhan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmQLDaoTao.resx">
+      <DependentUpon>FrmQLDaoTao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmMainAdmin.resx">
+      <DependentUpon>FrmMainAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmQLDiem.resx">
+      <DependentUpon>FrmQLDiem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmQLLichThi.resx">
+      <DependentUpon>FrmQLLichThi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmQLSV.resx">
+      <DependentUpon>FrmQLSV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmQuanLyHocPhan.resx">
+      <DependentUpon>FrmQuanLyHocPhan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmQuanLyMonHoc.resx">
+      <DependentUpon>FrmQuanLyMonHoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmQuanLyTKB.resx">
+      <DependentUpon>FrmQuanLyTKB.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmTongQuan.resx">
+      <DependentUpon>FrmTongQuan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDangNhap.resx">
+      <DependentUpon>FrmDangNhap.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiangVien\FmTKBGV.resx">
+      <DependentUpon>FmTKBGV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiangVien\FrmMainGV.resx">
+      <DependentUpon>FrmMainGV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiangVien\FrmNhapDiem.resx">
+      <DependentUpon>FrmNhapDiem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinhVien\FrmDiem.resx">
+      <DependentUpon>FrmDiem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinhVien\FrmDKHP.resx">
+      <DependentUpon>FrmDKHP.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinhVien\FrmLichThi.resx">
+      <DependentUpon>FrmLichThi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinhVien\FrmMainSV.resx">
+      <DependentUpon>FrmMainSV.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinhVien\FrmTKBHky.resx">
+      <DependentUpon>FrmTKBHky.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinhVien\FrmTKBTuan.resx">
+      <DependentUpon>FrmTKBTuan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinhVien\FrmTTSV.resx">
+      <DependentUpon>FrmTTSV.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BUS_QLSV\BUS_QLSV.csproj">
+      <Project>{efc41bad-25c2-40fa-867f-0534e7c6c8fd}</Project>
+      <Name>BUS_QLSV</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DTO_QLSV\DTO_QLSV.csproj">
+      <Project>{95fc5f17-6d6e-4051-a84b-9a49e2edffe9}</Project>
+      <Name>DTO_QLSV</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\alarme_old_school.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\applications_engineering.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Award.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Books-1-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clients_group-32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\college_3D-32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Courses-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete-file-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gnome-fs-loading-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Graduate_Diploma-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\graduated.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gwenview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\printer_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Printer-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\strategy_planning-32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\149071.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\295128.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back_2.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
