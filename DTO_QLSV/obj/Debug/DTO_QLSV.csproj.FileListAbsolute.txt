@@ -1,0 +1,12 @@
+D:\QLSV\DTO_QLSV\bin\Debug\DTO_QLSV.dll
+D:\QLSV\DTO_QLSV\bin\Debug\DTO_QLSV.pdb
+D:\QLSV\DTO_QLSV\obj\Debug\DTO_QLSV.csproj.AssemblyReference.cache
+D:\QLSV\DTO_QLSV\obj\Debug\DTO_QLSV.csproj.CoreCompileInputs.cache
+D:\QLSV\DTO_QLSV\obj\Debug\DTO_QLSV.dll
+D:\QLSV\DTO_QLSV\obj\Debug\DTO_QLSV.pdb
+C:\Users\rakit\OneDrive\Desktop\Nhom9\QLSV\DTO_QLSV\bin\Debug\DTO_QLSV.dll
+C:\Users\rakit\OneDrive\Desktop\Nhom9\QLSV\DTO_QLSV\bin\Debug\DTO_QLSV.pdb
+C:\Users\rakit\OneDrive\Desktop\Nhom9\QLSV\DTO_QLSV\obj\Debug\DTO_QLSV.csproj.AssemblyReference.cache
+C:\Users\rakit\OneDrive\Desktop\Nhom9\QLSV\DTO_QLSV\obj\Debug\DTO_QLSV.csproj.CoreCompileInputs.cache
+C:\Users\rakit\OneDrive\Desktop\Nhom9\QLSV\DTO_QLSV\obj\Debug\DTO_QLSV.dll
+C:\Users\rakit\OneDrive\Desktop\Nhom9\QLSV\DTO_QLSV\obj\Debug\DTO_QLSV.pdb
